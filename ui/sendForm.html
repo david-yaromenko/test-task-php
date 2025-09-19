@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Form data</title>
+    <link rel="stylesheet" href="../style/style.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <h1>Send data</h1>
+        <form id="sendForm">
+            <label>firstName<br>
+                <input type="text" name="firstName" required>
+            </label>
+            <label>lastName<br>
+                <input type="text" name="lastName" required>
+            </label>
+            <label>phone<br>
+                <input type="number" name="phone" required>
+            </label>
+            <label>email<br>
+                <input type="email" name="email" required>
+            </label>
+            <button type="submit">Send</button><br>
+            <div class="message" id="statusMessage" style="margin-top:10px;color:green;"></div><br>
+            <a href="/ui/leadTable.html">Get lead status</a>
+        </form>
+    </div>
+
+    <script src="/script/script.js"></script>
+</body>
+
+</html>
