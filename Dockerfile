@@ -1,9 +1,10 @@
-FROM php:8.2-cli
 
-WORKDIR /app
+FROM php:8.2-apache
 
-COPY . .
+COPY . /var/www/html/
 
-EXPOSE 8080
+WORKDIR /var/www/html/
 
-CMD ["php", "-S", "0.0.0.0:8080", "-t", "."]
+RUN a2enmod rewrite
+
+EXPOSE 80
